@@ -606,7 +606,7 @@ export default function App() {
     (async () => {
       if (tgUser) {
         const data = await api.get("/user/" + tgUser.id);
-        if (data && data.telegram_id) {
+        if (data && data.telegram_id && data.phone) {
           setUser(data);
           setUserData(data);
           if (data.is_admin) {
